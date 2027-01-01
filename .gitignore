@@ -1,0 +1,8 @@
+*.class
+*.jar
+dist/
+package-input/
+.vscode/
+.idea/
+*.log
+.env
